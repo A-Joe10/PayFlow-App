@@ -1,0 +1,6 @@
+{
+  "name": "PayFlow",
+  "description": "A premium offline-first personal finance tracker with real-time budget insights, automated daily expense reports, and cloud synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
